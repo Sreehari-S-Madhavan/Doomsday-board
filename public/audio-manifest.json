@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "counts": {
+    "discovered": 47,
+    "bgm": 8,
+    "sfx": 14,
+    "ambient": 7,
+    "unclassified": 18
+  },
+  "assets": [
+    {
+      "id": "among-us-imposter-reveal-se",
+      "name": "among us imposter reveal se",
+      "path": "/music/among-us-imposter-reveal-se.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "gameplay",
+      "contexts": [
+        "menu",
+        "lobby",
+        "gameplay",
+        "mystery"
+      ],
+      "loop": false
+    },
+    {
+      "id": "among-us-role-reveal-sound",
+      "name": "among us role reveal sound",
+      "path": "/music/among-us-role-reveal-sound.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "gameplay",
+      "contexts": [
+        "menu",
+        "lobby",
+        "gameplay",
+        "mystery"
+      ],
+      "loop": false
+    },
+    {
+      "id": "bruh",
+      "name": "bruh",
+      "path": "/music/bruh.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "cid-le-mdc",
+      "name": "cid le mdc",
+      "path": "/music/cid-le-mdc.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "d-a-t-t-e-b-a-y-o-meme-audiotrimmer",
+      "name": "d a t t e b a y o meme audiotrimmer",
+      "path": "/music/d-a-t-t-e-b-a-y-o-meme-audiotrimmer.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "discord-notification-sound",
+      "name": "discord notification sound",
+      "path": "/music/discord-notification-sound.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "domain-expansion-sukuna-1",
+      "name": "domain expansion sukuna (1)",
+      "path": "/music/domain-expansion-sukuna (1).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "battle",
+      "contexts": [
+        "battle",
+        "challenge",
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "emotional-damage-meme",
+      "name": "emotional damage meme",
+      "path": "/music/emotional-damage-meme.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "faaah",
+      "name": "faaah",
+      "path": "/music/faaah.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "gay",
+      "name": "gay",
+      "path": "/music/gay.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "get-out-meme",
+      "name": "get out meme",
+      "path": "/music/get-out-meme.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "gta-san-andreas-ah-shit-here-we-go-again",
+      "name": "gta san andreas ah shit here we go again",
+      "path": "/music/gta-san-andreas-ah-shit-here-we-go-again.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "gta-v-wasted-death-sound",
+      "name": "gta v wasted (death sound)",
+      "path": "/music/gta-v-wasted-(death-sound).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "hakari-jackpot",
+      "name": "hakari jackpot",
+      "path": "/music/hakari-jackpot.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "gameplay",
+      "contexts": [
+        "menu",
+        "lobby",
+        "gameplay",
+        "mystery"
+      ],
+      "loop": false
+    },
+    {
+      "id": "i-am-steve-minecraft-movie",
+      "name": "i am steve minecraft movie",
+      "path": "/music/i-am-steve-minecraft-movie.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "indian-christmas-2-0-1",
+      "name": "indian christmas 2 0 (1)",
+      "path": "/music/indian-christmas-2-0 (1).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "indian-remix-christmas",
+      "name": "indian remix (christmas)",
+      "path": "/music/indian-remix-(christmas).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "is-ka-karan-narendar-modi",
+      "name": "is ka karan narendar modi",
+      "path": "/music/is-ka-karan-narendar-modi.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "itachi-sharingan",
+      "name": "itachi sharingan",
+      "path": "/music/itachi-sharingan.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "jjk-im-you",
+      "name": "jjk im you",
+      "path": "/music/jjk-im-you.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "jojos-golden-wind",
+      "name": "jojos golden wind",
+      "path": "/music/jojos-golden-wind.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "battle",
+      "contexts": [
+        "battle",
+        "challenge",
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "joker-why-so-serious-laugh",
+      "name": "joker why so serious laugh",
+      "path": "/music/joker-why-so-serious-laugh.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "kyu-re-madarchod-cid",
+      "name": "kyu re madarchod cid",
+      "path": "/music/kyu-re-madarchod-cid.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "mahoraga-devine-wheel-adapting-sound",
+      "name": "mahoraga devine wheel adapting sound",
+      "path": "/music/mahoraga-devine-wheel-adapting-sound.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "michael-jackson-hee-hee",
+      "name": "michael jackson hee hee",
+      "path": "/music/michael-jackson-hee-hee.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "modi-ji-bhojyam",
+      "name": "modi ji bhojyam",
+      "path": "/music/modi-ji-bhojyam.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "modi-ji-rona-band-kijiye",
+      "name": "modi ji rona band kijiye",
+      "path": "/music/modi-ji-rona-band-kijiye.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "modi-ji-wah",
+      "name": "modi ji wah",
+      "path": "/music/modi-ji-wah.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "naruto-sad-music-instant-1",
+      "name": "naruto sad music instant (1)",
+      "path": "/music/naruto-sad-music-instant (1).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "one-piece-intro",
+      "name": "one piece intro",
+      "path": "/music/one-piece-intro.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "battle",
+      "contexts": [
+        "battle",
+        "challenge",
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "one-piece-x-iphone-ringtone",
+      "name": "one piece x iphone ringtone",
+      "path": "/music/one-piece-x-iphone-ringtone.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "peter-griffin-family-guy-whoa-whoa-whoa",
+      "name": "peter griffin family guy whoa whoa whoa",
+      "path": "/music/peter-griffin-family-guy-whoa-whoa-whoa.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "peter-griffin-oh-my-god-who-the-hell-cares",
+      "name": "peter griffin oh my god who the hell cares",
+      "path": "/music/peter-griffin-oh-my-god-who-the-hell-cares.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "peter-griffin-song",
+      "name": "peter griffin song",
+      "path": "/music/peter-griffin-song.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "gameplay",
+      "contexts": [
+        "menu",
+        "lobby",
+        "gameplay",
+        "mystery"
+      ],
+      "loop": false
+    },
+    {
+      "id": "pikachu-scream",
+      "name": "pikachu scream",
+      "path": "/music/pikachu_scream.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "rahul-gandhi-khatam",
+      "name": "rahul gandhi khatam",
+      "path": "/music/rahul-gandhi-khatam.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "six-seven-explained-like-jjk",
+      "name": "six seven explained like jjk",
+      "path": "/music/six-seven-explained-like-jjk.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "spider-sunflower",
+      "name": "spider sunflower",
+      "path": "/music/spider-sunflower.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "spiderman-meme-song",
+      "name": "spiderman meme song",
+      "path": "/music/spiderman-meme-song.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "spiderman-miguel-ohara-sound-effect",
+      "name": "spiderman miguel ohara sound effect",
+      "path": "/music/spiderman-miguel-ohara-sound-effect.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "ambient",
+      "category": "lobby",
+      "contexts": [
+        "lobby",
+        "menu"
+      ],
+      "loop": true
+    },
+    {
+      "id": "spongebob-fail",
+      "name": "spongebob fail",
+      "path": "/music/spongebob-fail.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "wake-up-to-reality",
+      "name": "wake up to reality",
+      "path": "/music/wake-up-to-reality.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "we-need-to-cook-breaking-bad-jesse",
+      "name": "we need to cook (breaking bad jesse)",
+      "path": "/music/we-need-to-cook-(breaking-bad-jesse).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "whats-9-10-vine",
+      "name": "whats 9 + 10 vine",
+      "path": "/music/whats-9-+-10-vine.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "where-you-go-i-go-jjk-tyr9a0p",
+      "name": "where you go i go jjk tyR9a0P",
+      "path": "/music/where-you-go-i-go-jjk_tyR9a0P.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "unclassified",
+      "category": "gameplay",
+      "contexts": [
+        "gameplay"
+      ],
+      "loop": false
+    },
+    {
+      "id": "you-are-a-fool-to-challenge-a-god",
+      "name": "you are a fool to challenge a god",
+      "path": "/music/you-are-a-fool-to-challenge-a-god.mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "sfx",
+      "category": "sfx",
+      "contexts": [],
+      "loop": false
+    },
+    {
+      "id": "yowai-mo-gojo",
+      "name": "yowai mo (gojo)",
+      "path": "/music/yowai-mo-(gojo).mp3",
+      "duration": null,
+      "volume": 1,
+      "type": "bgm",
+      "category": "battle",
+      "contexts": [
+        "battle",
+        "challenge",
+        "gameplay"
+      ],
+      "loop": false
+    }
+  ]
+}

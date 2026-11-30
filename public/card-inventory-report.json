@@ -1,0 +1,207 @@
+{
+  "scannedAt": "2026-11-30T18:20:13.259Z",
+  "discovered": 39,
+  "configured": 39,
+  "unconfigured": 0,
+  "excluded": 0,
+  "ambiguous": [],
+  "duplicateIds": [],
+  "invalidPaths": [],
+  "cards": [
+    {
+      "id": "card-007",
+      "artworkPath": "/images/007.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-aizen-ikka",
+      "artworkPath": "/images/aizen ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-arjuna-ikka",
+      "artworkPath": "/images/arjuna ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-asta-ikka",
+      "artworkPath": "/images/asta ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-batman",
+      "artworkPath": "/images/batman.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-captain-america",
+      "artworkPath": "/images/captain america.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-doctor-strange",
+      "artworkPath": "/images/doctor strange.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-doom-ikka",
+      "artworkPath": "/images/doom ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-elden-ring",
+      "artworkPath": "/images/elden ring.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-fang-yuan",
+      "artworkPath": "/images/fang yuan.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-freedom-fighter-ikka",
+      "artworkPath": "/images/freedom fighter ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-gehrman-sparrow",
+      "artworkPath": "/images/gehrman sparrow.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-goblin-ikka",
+      "artworkPath": "/images/goblin ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-ikka-ghost",
+      "artworkPath": "/images/ikka ghost.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-ikka-loki",
+      "artworkPath": "/images/ikka loki.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-ikka-wolv",
+      "artworkPath": "/images/ikka wolv.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-iron-man",
+      "artworkPath": "/images/iron man.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-italian-ikka",
+      "artworkPath": "/images/italian ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-jadayu",
+      "artworkPath": "/images/jadayu.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-jirayya",
+      "artworkPath": "/images/jirayya.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-joker",
+      "artworkPath": "/images/joker.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-lord-ikka",
+      "artworkPath": "/images/lord ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-lotm",
+      "artworkPath": "/images/lotm.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-luffy",
+      "artworkPath": "/images/luffy.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-muslim-ikka",
+      "artworkPath": "/images/muslim ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-napolean-alwi",
+      "artworkPath": "/images/napolean alwi.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-naruto-ikka",
+      "artworkPath": "/images/naruto ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-red-dead-gang",
+      "artworkPath": "/images/red dead gang.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-sanji",
+      "artworkPath": "/images/sanji.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-sasuke",
+      "artworkPath": "/images/sasuke.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-shanks",
+      "artworkPath": "/images/shanks.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-smoking-banana",
+      "artworkPath": "/images/smoking banana.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-spider-ikka",
+      "artworkPath": "/images/spider ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-superman",
+      "artworkPath": "/images/superman.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-tanjiro",
+      "artworkPath": "/images/tanjiro.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-thor-ikka",
+      "artworkPath": "/images/thor ikka.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-treeman",
+      "artworkPath": "/images/treeman.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-whitebeard",
+      "artworkPath": "/images/whitebeard.png",
+      "status": "configured"
+    },
+    {
+      "id": "card-with-gandhi",
+      "artworkPath": "/images/with gandhi.png",
+      "status": "configured"
+    }
+  ]
+}
